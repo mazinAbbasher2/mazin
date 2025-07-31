@@ -124,7 +124,7 @@ STATIC_ROOT = os.path.join(BASE_DIR, 'static/')
 
 
 # Add these lines for media files
-MEDIA_URL = '/media/'
+MEDIA_URL = '/images/'
 MEDIA_ROOT = BASE_DIR / 'projects'
 
 # Default primary key field type
