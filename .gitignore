@@ -11,3 +11,4 @@ env/
 # /images/
 /static/
 !/api/static/
+venv/
