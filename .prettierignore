@@ -1,0 +1,4 @@
+# Django templates contain template tags ({% %}, {{ }}) that HTML/CSS
+# formatters corrupt (splitting tags across lines / mangling tags inside
+# <style>). Keep formatters away from them.
+templates/
