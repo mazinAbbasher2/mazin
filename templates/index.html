@@ -994,7 +994,7 @@
 
         <div class="hero__portrait reveal" style="--reveal-delay:.2s">
             <div class="portrait-frame" data-parallax="0.08" data-media-parallax>
-                <img src="{% static 'aa.jpg' %}" alt="Portrait of Mazin Abbashar" width="600" height="750">
+                <img src="{% static 'aa.webp' %}" alt="Portrait of Mazin Abbashar" width="600" height="750">
             </div>
             <span class="portrait-tag"><span class="brand__dot"></span> Full-Stack Developer · Est. 2022</span>
             <div class="portrait-orbit" aria-hidden="true">
@@ -1261,7 +1261,7 @@
     <ul class="work__list" data-work>
         {% for project in projects %}
         <li class="work__item reveal" data-work-item
-            data-img="{% if project.image %}{{ project.image.url }}{% else %}{% static 'default_project.png' %}{% endif %}">
+            data-img="{% if project.image %}{{ project.image.url }}{% else %}{% static 'default_project.webp' %}{% endif %}">
             <a class="work__link" href="{% url 'project_detail' project.id %}" data-cursor="view"
                 data-cursor-label="Open" aria-label="View {{ project.title }}">
                 <span class="work__num">{{ forloop.counter|stringformat:"02d" }}</span>
@@ -1273,16 +1273,16 @@
             </a>
             <div class="work__thumb">
                 <img loading="lazy"
-                    src="{% if project.image %}{{ project.image.url }}{% else %}{% static 'default_project.png' %}{% endif %}"
+                    src="{% if project.image %}{{ project.image.url }}{% else %}{% static 'default_project.webp' %}{% endif %}"
                     alt="{{ project.title }} preview"
-                    onerror="this.onerror=null;this.src='{% static 'default_project.png' %}'">
+                    onerror="this.onerror=null;this.src='{% static 'default_project.webp' %}'">
             </div>
         </li>
         {% endfor %}
     </ul>
 
     <div class="work__preview" data-work-preview aria-hidden="true">
-        <img alt="" onerror="this.onerror=null;this.src='{% static 'default_project.png' %}'">
+        <img alt="" onerror="this.onerror=null;this.src='{% static 'default_project.webp' %}'">
         <span class="work__preview-tag">View project ↗</span>
     </div>
 </section>
@@ -1294,7 +1294,7 @@
         <h2 class="section-title reveal">Where the <em>foundations</em> were laid.</h2>
     </div>
     <div class="edu reveal" data-spotlight>
-        <div class="edu__logo"><img src="{% static 'sudan.png' %}" alt="Sudan University of Science and Technology">
+        <div class="edu__logo"><img src="{% static 'sudan.webp' %}" alt="Sudan University of Science and Technology">
         </div>
         <div>
             <h3>Sudan University of Science &amp; Technology</h3>

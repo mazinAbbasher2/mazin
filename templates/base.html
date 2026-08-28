@@ -29,8 +29,8 @@
         content="{% block meta_description %}Mazin Abbashar is a backend-focused full-stack developer (Python, Django, React Native) building scalable backends, real-time apps and secure fintech integrations. Meta & IBM certified.{% endblock %}">
     <meta name="author" content="Mazin Abbashar">
     <link rel="canonical" href="{{ request.build_absolute_uri }}">
-    <link rel="icon" href="{% static 'aa.jpg' %}">
-    <link rel="apple-touch-icon" href="{% static 'aa.jpg' %}">
+    <link rel="icon" href="{% static 'aa.webp' %}">
+    <link rel="apple-touch-icon" href="{% static 'aa.webp' %}">
 
     <!-- Open Graph / Twitter -->
     <meta property="og:type" content="{% block og_type %}website{% endblock %}">
@@ -40,13 +40,13 @@
         content="{% block og_description %}Backend-focused full-stack developer building scalable backends, real-time apps and secure fintech integrations.{% endblock %}">
     <meta property="og:url" content="{{ request.build_absolute_uri }}">
     <meta property="og:image"
-        content="{% block og_image %}{{ request.scheme }}://{{ request.get_host }}{% static 'aa.jpg' %}{% endblock %}">
+        content="{% block og_image %}{{ request.scheme }}://{{ request.get_host }}{% static 'aa.webp' %}{% endblock %}">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="{% block tw_title %}Mazin Abbashar — Backend-focused Full-Stack Developer{% endblock %}">
     <meta name="twitter:description"
         content="Backend-focused full-stack developer building scalable backends, real-time apps and secure fintech integrations.">
     <meta name="twitter:image"
-        content="{% block tw_image %}{{ request.scheme }}://{{ request.get_host }}{% static 'aa.jpg' %}{% endblock %}">
+        content="{% block tw_image %}{{ request.scheme }}://{{ request.get_host }}{% static 'aa.webp' %}{% endblock %}">
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">

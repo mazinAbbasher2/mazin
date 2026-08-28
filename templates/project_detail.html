@@ -393,7 +393,7 @@
         {% if project.image %}
         <div class="proj-hero__media reveal" style="--reveal-delay:.1s" data-parallax="0.06" data-media-parallax>
             <img src="{{ project.image.url }}" alt="{{ project.title }}" width="800" height="600"
-                onerror="this.onerror=null;this.src='{% static 'default_project.png' %}'">
+                onerror="this.onerror=null;this.src='{% static 'default_project.webp' %}'">
         </div>
         {% endif %}
     </div>
@@ -409,7 +409,7 @@
             role="button" tabindex="0" aria-label="Open image {{ forloop.counter }}" data-cursor="view"
             data-cursor-label="Zoom">
             <img loading="lazy" src="{{ img.image.url }}" alt="{{ project.title }} — screen {{ forloop.counter }}"
-                onerror="this.onerror=null;this.src='{% static 'default_project.png' %}'">
+                onerror="this.onerror=null;this.src='{% static 'default_project.webp' %}'">
             <span class="shot__zoom" aria-hidden="true">⤢</span>
         </div>
         {% endfor %}
